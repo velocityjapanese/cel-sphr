@@ -479,5 +479,42 @@
       }
     ],
     "timestamp": "2026-11-30T21:16:01.844556+00:00"
+  },
+  {
+    "video_file": "CelloSpheric_15min_20261202_053726.mp4",
+    "youtube_id": "PBpSk9kjZZs",
+    "youtube_url": "https://youtu.be/PBpSk9kjZZs",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Cello & Piano | Solace in the Evening Star · Original Cinematic Suite",
+    "piece_title": "Solace in the Evening Star",
+    "seed": 1533352693,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Dusk"
+      },
+      {
+        "time": "02:56",
+        "title": "II. Stillness"
+      },
+      {
+        "time": "05:30",
+        "title": "III. Tide"
+      },
+      {
+        "time": "07:50",
+        "title": "IV. Radiance"
+      },
+      {
+        "time": "10:35",
+        "title": "V. Embers"
+      },
+      {
+        "time": "12:35",
+        "title": "VI. Snowfall"
+      }
+    ],
+    "timestamp": "2026-12-02T05:53:27.327982+00:00"
   }
 ]
