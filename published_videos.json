@@ -516,5 +516,42 @@
       }
     ],
     "timestamp": "2026-12-02T05:53:27.327982+00:00"
+  },
+  {
+    "video_file": "CelloSpheric_15min_20261203_100330.mp4",
+    "youtube_id": "_tenePhEmfE",
+    "youtube_url": "https://youtu.be/_tenePhEmfE",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Cello & Piano | Serenade beneath the Fallen Snow",
+    "piece_title": "Serenade beneath the Fallen Snow",
+    "seed": 99918906,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Reverie"
+      },
+      {
+        "time": "02:57",
+        "title": "II. Embers"
+      },
+      {
+        "time": "05:34",
+        "title": "III. Drift"
+      },
+      {
+        "time": "07:58",
+        "title": "IV. Cascade"
+      },
+      {
+        "time": "10:45",
+        "title": "V. Tide"
+      },
+      {
+        "time": "12:51",
+        "title": "VI. Stillness"
+      }
+    ],
+    "timestamp": "2026-12-03T10:19:26.961879+00:00"
   }
 ]
