@@ -553,5 +553,42 @@
       }
     ],
     "timestamp": "2026-12-03T10:19:26.961879+00:00"
+  },
+  {
+    "video_file": "CelloSpheric_15min_20261204_164741.mp4",
+    "youtube_id": "bgLeaQhOPEI",
+    "youtube_url": "https://youtu.be/bgLeaQhOPEI",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Cello & Piano | Romanza for the Distant Bells · Original Cinematic Cello (HD)",
+    "piece_title": "Romanza for the Distant Bells",
+    "seed": 785524828,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Embers"
+      },
+      {
+        "time": "02:55",
+        "title": "II. Return"
+      },
+      {
+        "time": "05:33",
+        "title": "III. Snowfall"
+      },
+      {
+        "time": "07:59",
+        "title": "IV. Stillness"
+      },
+      {
+        "time": "10:45",
+        "title": "V. Radiance"
+      },
+      {
+        "time": "12:54",
+        "title": "VI. Dusk"
+      }
+    ],
+    "timestamp": "2026-12-04T17:10:27.071306+00:00"
   }
 ]
