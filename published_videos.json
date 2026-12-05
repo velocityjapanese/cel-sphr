@@ -590,5 +590,42 @@
       }
     ],
     "timestamp": "2026-12-04T17:10:27.071306+00:00"
+  },
+  {
+    "video_file": "CelloSpheric_15min_20261205_165705.mp4",
+    "youtube_id": "ZEC-LgjKhl4",
+    "youtube_url": "https://youtu.be/ZEC-LgjKhl4",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Cello & Piano | Meditation upon the Fallen Snow · Original Cinematic Suite",
+    "piece_title": "Meditation upon the Fallen Snow",
+    "seed": 1295914833,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Cascade"
+      },
+      {
+        "time": "02:57",
+        "title": "II. Ascent"
+      },
+      {
+        "time": "05:34",
+        "title": "III. Snowfall"
+      },
+      {
+        "time": "07:58",
+        "title": "IV. Tide"
+      },
+      {
+        "time": "10:45",
+        "title": "V. Reverie"
+      },
+      {
+        "time": "12:51",
+        "title": "VI. Dusk"
+      }
+    ],
+    "timestamp": "2026-12-05T17:16:57.429219+00:00"
   }
 ]
