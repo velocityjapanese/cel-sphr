@@ -627,5 +627,42 @@
       }
     ],
     "timestamp": "2026-12-05T17:16:57.429219+00:00"
+  },
+  {
+    "video_file": "CelloSpheric_15min_20261206_165553.mp4",
+    "youtube_id": "nRCGe8-I1ak",
+    "youtube_url": "https://youtu.be/nRCGe8-I1ak",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Cello & Piano | Barcarolle of the Silver Meadow · Original Cinematic Cello",
+    "piece_title": "Barcarolle of the Silver Meadow",
+    "seed": 1190654348,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Return"
+      },
+      {
+        "time": "02:56",
+        "title": "II. Embers"
+      },
+      {
+        "time": "05:30",
+        "title": "III. Radiance"
+      },
+      {
+        "time": "07:50",
+        "title": "IV. Horizon"
+      },
+      {
+        "time": "10:35",
+        "title": "V. Snowfall"
+      },
+      {
+        "time": "12:35",
+        "title": "VI. Drift"
+      }
+    ],
+    "timestamp": "2026-12-06T17:15:37.643589+00:00"
   }
 ]
