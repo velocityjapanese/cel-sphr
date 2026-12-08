@@ -664,5 +664,42 @@
       }
     ],
     "timestamp": "2026-12-06T17:15:37.643589+00:00"
+  },
+  {
+    "video_file": "CelloSpheric_15min_20261208_201037.mp4",
+    "youtube_id": "O25zbntW3gA",
+    "youtube_url": "https://youtu.be/O25zbntW3gA",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Cello & Piano | Interlude beneath the Winter Lake · Original Cinematic (1080p HD)",
+    "piece_title": "Interlude beneath the Winter Lake",
+    "seed": 692660061,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Awakening"
+      },
+      {
+        "time": "02:49",
+        "title": "II. Stillness"
+      },
+      {
+        "time": "05:33",
+        "title": "III. Reverie"
+      },
+      {
+        "time": "07:51",
+        "title": "IV. Embers"
+      },
+      {
+        "time": "10:44",
+        "title": "V. Dusk"
+      },
+      {
+        "time": "12:44",
+        "title": "VI. Radiance"
+      }
+    ],
+    "timestamp": "2026-12-08T20:23:11.435513+00:00"
   }
 ]
