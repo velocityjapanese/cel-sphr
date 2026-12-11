@@ -738,5 +738,42 @@
       }
     ],
     "timestamp": "2026-12-09T23:33:01.264286+00:00"
+  },
+  {
+    "video_file": "CelloSpheric_15min_20261211_012151.mp4",
+    "youtube_id": "7gDAYokmELI",
+    "youtube_url": "https://youtu.be/7gDAYokmELI",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Cello & Piano | Etude of the Northern Lights · Original Cinematic Suite",
+    "piece_title": "Etude of the Northern Lights",
+    "seed": 1017610893,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Stillness"
+      },
+      {
+        "time": "02:55",
+        "title": "II. Return"
+      },
+      {
+        "time": "05:33",
+        "title": "III. Drift"
+      },
+      {
+        "time": "07:59",
+        "title": "IV. Horizon"
+      },
+      {
+        "time": "10:45",
+        "title": "V. Reverie"
+      },
+      {
+        "time": "12:54",
+        "title": "VI. Cascade"
+      }
+    ],
+    "timestamp": "2026-12-11T01:37:25.172833+00:00"
   }
 ]
