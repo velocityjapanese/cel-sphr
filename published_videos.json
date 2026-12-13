@@ -812,5 +812,42 @@
       }
     ],
     "timestamp": "2026-12-12T01:33:47.563560+00:00"
+  },
+  {
+    "video_file": "CelloSpheric_15min_20261212_235531.mp4",
+    "youtube_id": "lcIvczR40y0",
+    "youtube_url": "https://youtu.be/lcIvczR40y0",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Cello & Piano | Aubade in the Fallen Snow · Original Cinematic Cello",
+    "piece_title": "Aubade in the Fallen Snow",
+    "seed": 93122473,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Cascade"
+      },
+      {
+        "time": "02:49",
+        "title": "II. Awakening"
+      },
+      {
+        "time": "05:33",
+        "title": "III. Stillness"
+      },
+      {
+        "time": "07:51",
+        "title": "IV. Embers"
+      },
+      {
+        "time": "10:44",
+        "title": "V. Snowfall"
+      },
+      {
+        "time": "12:44",
+        "title": "VI. Reverie"
+      }
+    ],
+    "timestamp": "2026-12-13T00:08:43.317291+00:00"
   }
 ]
