@@ -849,5 +849,42 @@
       }
     ],
     "timestamp": "2026-12-13T00:08:43.317291+00:00"
+  },
+  {
+    "video_file": "CelloSpheric_15min_20261213_233922.mp4",
+    "youtube_id": "C3nF5ile90M",
+    "youtube_url": "https://youtu.be/C3nF5ile90M",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Cello & Piano | Serenade for the Gentle Tide · Original Cinematic Suite",
+    "piece_title": "Serenade for the Gentle Tide",
+    "seed": 1067003971,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Horizon"
+      },
+      {
+        "time": "02:51",
+        "title": "II. Drift"
+      },
+      {
+        "time": "05:38",
+        "title": "III. Radiance"
+      },
+      {
+        "time": "07:58",
+        "title": "IV. Awakening"
+      },
+      {
+        "time": "10:54",
+        "title": "V. Dusk"
+      },
+      {
+        "time": "12:55",
+        "title": "VI. Reverie"
+      }
+    ],
+    "timestamp": "2026-12-14T00:03:04.572295+00:00"
   }
 ]
