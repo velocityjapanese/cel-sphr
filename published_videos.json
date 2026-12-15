@@ -886,5 +886,42 @@
       }
     ],
     "timestamp": "2026-12-14T00:03:04.572295+00:00"
+  },
+  {
+    "video_file": "CelloSpheric_15min_20261215_044829.mp4",
+    "youtube_id": "7y9XS5QuzcA",
+    "youtube_url": "https://youtu.be/7y9XS5QuzcA",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Cello & Piano | Aubade of the Sleeping Garden · Original Cinematic Suite",
+    "piece_title": "Aubade of the Sleeping Garden",
+    "seed": 726386118,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Dusk"
+      },
+      {
+        "time": "02:54",
+        "title": "II. Snowfall"
+      },
+      {
+        "time": "05:29",
+        "title": "III. Return"
+      },
+      {
+        "time": "07:51",
+        "title": "IV. Horizon"
+      },
+      {
+        "time": "10:36",
+        "title": "V. Stillness"
+      },
+      {
+        "time": "12:39",
+        "title": "VI. Radiance"
+      }
+    ],
+    "timestamp": "2026-12-15T05:08:30.765863+00:00"
   }
 ]
