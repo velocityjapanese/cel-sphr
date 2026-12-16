@@ -923,5 +923,42 @@
       }
     ],
     "timestamp": "2026-12-15T05:08:30.765863+00:00"
+  },
+  {
+    "video_file": "CelloSpheric_15min_20261216_033719.mp4",
+    "youtube_id": "lhENica-7d0",
+    "youtube_url": "https://youtu.be/lhENica-7d0",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Cello & Piano | Etude beyond the Amber Dusk · Original Cinematic Cello",
+    "piece_title": "Etude beyond the Amber Dusk",
+    "seed": 504665087,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Cascade"
+      },
+      {
+        "time": "02:53",
+        "title": "II. Snowfall"
+      },
+      {
+        "time": "05:40",
+        "title": "III. Reverie"
+      },
+      {
+        "time": "07:57",
+        "title": "IV. Horizon"
+      },
+      {
+        "time": "10:55",
+        "title": "V. Stillness"
+      },
+      {
+        "time": "12:53",
+        "title": "VI. Return"
+      }
+    ],
+    "timestamp": "2026-12-16T03:53:33.451857+00:00"
   }
 ]
