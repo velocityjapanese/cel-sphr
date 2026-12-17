@@ -960,5 +960,42 @@
       }
     ],
     "timestamp": "2026-12-16T03:53:33.451857+00:00"
+  },
+  {
+    "video_file": "CelloSpheric_15min_20261217_145920.mp4",
+    "youtube_id": "O95c2cQwTI4",
+    "youtube_url": "https://youtu.be/O95c2cQwTI4",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Cello & Piano | Romanza beneath the Moonlit River · Original Cinematic Cello",
+    "piece_title": "Romanza beneath the Moonlit River",
+    "seed": 914716851,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Radiance"
+      },
+      {
+        "time": "02:55",
+        "title": "II. Reverie"
+      },
+      {
+        "time": "05:33",
+        "title": "III. Snowfall"
+      },
+      {
+        "time": "07:59",
+        "title": "IV. Dusk"
+      },
+      {
+        "time": "10:45",
+        "title": "V. Cascade"
+      },
+      {
+        "time": "12:54",
+        "title": "VI. Ascent"
+      }
+    ],
+    "timestamp": "2026-12-17T15:14:58.953899+00:00"
   }
 ]
