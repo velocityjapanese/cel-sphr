@@ -997,5 +997,42 @@
       }
     ],
     "timestamp": "2026-12-17T15:14:58.953899+00:00"
+  },
+  {
+    "video_file": "CelloSpheric_15min_20261218_145013.mp4",
+    "youtube_id": "fK4RCMgY1XQ",
+    "youtube_url": "https://youtu.be/fK4RCMgY1XQ",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Cello & Piano | Pastorale of the Velvet Rain · Original Cinematic Suite (1080p HD)",
+    "piece_title": "Pastorale of the Velvet Rain",
+    "seed": 754281433,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Dusk"
+      },
+      {
+        "time": "02:56",
+        "title": "II. Radiance"
+      },
+      {
+        "time": "05:30",
+        "title": "III. Cascade"
+      },
+      {
+        "time": "07:50",
+        "title": "IV. Tide"
+      },
+      {
+        "time": "10:35",
+        "title": "V. Ascent"
+      },
+      {
+        "time": "12:35",
+        "title": "VI. Stillness"
+      }
+    ],
+    "timestamp": "2026-12-18T15:07:25.227994+00:00"
   }
 ]
