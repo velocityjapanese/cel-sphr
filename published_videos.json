@@ -1071,5 +1071,42 @@
       }
     ],
     "timestamp": "2026-12-19T14:11:04.094269+00:00"
+  },
+  {
+    "video_file": "CelloSpheric_15min_20261220_141349.mp4",
+    "youtube_id": "2zhRJYAFHIw",
+    "youtube_url": "https://youtu.be/2zhRJYAFHIw",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Cello & Piano | Etude of the Glass Horizon · Original Cinematic Cello (1080p HD)",
+    "piece_title": "Etude of the Glass Horizon",
+    "seed": 432300887,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Stillness"
+      },
+      {
+        "time": "02:44",
+        "title": "II. Horizon"
+      },
+      {
+        "time": "05:24",
+        "title": "III. Return"
+      },
+      {
+        "time": "07:52",
+        "title": "IV. Embers"
+      },
+      {
+        "time": "10:40",
+        "title": "V. Dusk"
+      },
+      {
+        "time": "12:51",
+        "title": "VI. Reverie"
+      }
+    ],
+    "timestamp": "2026-12-20T14:29:51.975954+00:00"
   }
 ]
