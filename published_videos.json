@@ -1145,5 +1145,42 @@
       }
     ],
     "timestamp": "2026-12-21T18:06:23.615976+00:00"
+  },
+  {
+    "video_file": "CelloSpheric_15min_20261222_154657.mp4",
+    "youtube_id": "SKaS0YnpXI4",
+    "youtube_url": "https://youtu.be/SKaS0YnpXI4",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Cello & Piano | Etude of the Endless Blue · Original Cinematic (1080p HD)",
+    "piece_title": "Etude of the Endless Blue",
+    "seed": 1250409148,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Radiance"
+      },
+      {
+        "time": "02:50",
+        "title": "II. Snowfall"
+      },
+      {
+        "time": "05:35",
+        "title": "III. Return"
+      },
+      {
+        "time": "08:06",
+        "title": "IV. Stillness"
+      },
+      {
+        "time": "11:01",
+        "title": "V. Ascent"
+      },
+      {
+        "time": "13:13",
+        "title": "VI. Embers"
+      }
+    ],
+    "timestamp": "2026-12-22T15:59:59.755076+00:00"
   }
 ]
