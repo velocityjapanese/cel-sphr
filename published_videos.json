@@ -1256,5 +1256,42 @@
       }
     ],
     "timestamp": "2026-12-24T15:47:53.579635+00:00"
+  },
+  {
+    "video_file": "CelloSpheric_15min_20261225_153618.mp4",
+    "youtube_id": "qBksXv2nsC4",
+    "youtube_url": "https://youtu.be/qBksXv2nsC4",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Cello & Piano | Prelude of the Pale Horizon · Original Cinematic (HD)",
+    "piece_title": "Prelude of the Pale Horizon",
+    "seed": 1818834947,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Radiance"
+      },
+      {
+        "time": "02:57",
+        "title": "II. Embers"
+      },
+      {
+        "time": "05:34",
+        "title": "III. Horizon"
+      },
+      {
+        "time": "07:58",
+        "title": "IV. Reverie"
+      },
+      {
+        "time": "10:45",
+        "title": "V. Tide"
+      },
+      {
+        "time": "12:51",
+        "title": "VI. Drift"
+      }
+    ],
+    "timestamp": "2026-12-25T15:56:04.876018+00:00"
   }
 ]
