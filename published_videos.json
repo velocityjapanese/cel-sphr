@@ -1330,5 +1330,42 @@
       }
     ],
     "timestamp": "2026-12-26T15:07:26.820588+00:00"
+  },
+  {
+    "video_file": "CelloSpheric_15min_20261227_151406.mp4",
+    "youtube_id": "aQg6csCiGEo",
+    "youtube_url": "https://youtu.be/aQg6csCiGEo",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Cello & Piano | Elegy for the Winter Lake · Original Cinematic Suite",
+    "piece_title": "Elegy for the Winter Lake",
+    "seed": 1728599225,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Drift"
+      },
+      {
+        "time": "02:53",
+        "title": "II. Awakening"
+      },
+      {
+        "time": "05:40",
+        "title": "III. Embers"
+      },
+      {
+        "time": "07:57",
+        "title": "IV. Cascade"
+      },
+      {
+        "time": "10:55",
+        "title": "V. Return"
+      },
+      {
+        "time": "12:53",
+        "title": "VI. Dusk"
+      }
+    ],
+    "timestamp": "2026-12-27T15:30:23.183492+00:00"
   }
 ]
