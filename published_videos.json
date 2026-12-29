@@ -1404,5 +1404,42 @@
       }
     ],
     "timestamp": "2026-12-28T19:07:25.715396+00:00"
+  },
+  {
+    "video_file": "CelloSpheric_15min_20261229_162142.mp4",
+    "youtube_id": "nA4qPTCIX6g",
+    "youtube_url": "https://youtu.be/nA4qPTCIX6g",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Cello & Piano | Elegy upon the Pale Horizon · Original Cinematic (HD)",
+    "piece_title": "Elegy upon the Pale Horizon",
+    "seed": 152819976,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Cascade"
+      },
+      {
+        "time": "02:53",
+        "title": "II. Horizon"
+      },
+      {
+        "time": "05:29",
+        "title": "III. Stillness"
+      },
+      {
+        "time": "07:52",
+        "title": "IV. Return"
+      },
+      {
+        "time": "10:49",
+        "title": "V. Reverie"
+      },
+      {
+        "time": "12:56",
+        "title": "VI. Awakening"
+      }
+    ],
+    "timestamp": "2026-12-29T16:34:49.340224+00:00"
   }
 ]
